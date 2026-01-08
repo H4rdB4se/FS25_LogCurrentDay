@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="93">
+    <author>H4rd_B4se</author>
+    <version>1.0</version>
+    <title>
+        <en>Log Current Day</en>
+    </title>
+    <description>
+        <en><![CDATA[Logs the current day into a file to be able to process it with other applications. This is only working on a dedicated server.]]></en>
+    </description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="lib/ModHelper.lua" />
+        <sourceFile filename="scripts/logCurrentDay.lua"/>
+    </extraSourceFiles>
+</modDesc>
